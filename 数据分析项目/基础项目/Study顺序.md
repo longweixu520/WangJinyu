@@ -1,0 +1,17 @@
+- Numpy基础
+- Python + SQL
+- 互联网黑话生成器
+- 基于Numpy的股票分析
+- Numpy进阶
+- 数据分析报告
+- Pandas的增删改查
+- Pandas数据概览
+- Pandas数据清洗
+- Pandas实战速学
+- Matplotlib初识
+- Matplotlib基础图表
+- Matplotlib高级图表
+- Matplotlib组合图表
+- Seaborn全文
+- Pyecharts全文
+- 基于BOSS直聘数据，剖析数据分析岗各维度综合现状
